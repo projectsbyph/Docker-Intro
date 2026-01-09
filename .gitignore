@@ -1,0 +1,18 @@
+# Byggmappar (skapas automatiskt när du kör koden)
+bin/
+obj/
+
+# Användarspecifika inställningar (vill vi inte dela)
+*.user
+*.userosscache
+*.suo
+
+# Systemfiler
+.DS_Store
+Thumbs.db
+
+# Visual Studio Code
+.vscode/
+
+# Miljövariabler (VIKTIGT: ladda aldrig upp lösenord!)
+.env
